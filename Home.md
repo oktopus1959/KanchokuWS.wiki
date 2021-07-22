@@ -1,4 +1,4 @@
-今後の予定とか、考えてることとか。「TODO」は[こちら](https://github.com/oktopus1959/KanchokuWS/wiki/TODO)。
+漢直Win の後継を目指す KanchokuWS の今後の予定とか、考えてることとか。「TODO」は[こちら](https://github.com/oktopus1959/KanchokuWS/wiki/TODO)。
 
 ## 交ぜ書きでのスペースキーの扱いについて(2021/7/22)
 一口に漢直の利用者、といっても様々な方がいる。交ぜ書き変換をメインに使う人だと、スペースキーで変換、というのが便利だろう。
