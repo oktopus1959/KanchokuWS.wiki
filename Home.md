@@ -12,6 +12,7 @@
 となる。
 
 ![image](https://user-images.githubusercontent.com/69497430/126579968-dcc7ae95-0296-406a-83bc-dc1118b163e4.png)
+![image](https://user-images.githubusercontent.com/69497430/126580474-fd727682-ae72-4f93-9395-2db5b6535e15.png)
 
 でも、今回導入した自動履歴検索のように横列鍵盤表示にして変換と同時に第1優先候補で入力文字列を置換してやったほうが、
 ふつうのIMEっぽくてよいだろうか。第1優先候補の精度に依存するかな。
