@@ -24,5 +24,10 @@
 
 つまり、「すぶた」と入力してから Shift+Space を押すと上のような縦列鍵盤が表示され、もう一度 Shift+Space (Space だけでもOK) を押すと、「酢豚」が選択される。
 
+### 追記2
+スペースキーを交ぜ書き変換呼び出しに割り当てるには、設定ダイアログで以下のように設定します。
+
+![image](https://user-images.githubusercontent.com/69497430/126652652-d511b8d7-f487-4b70-8f7f-9dfc130b3041.png)
+
 ## 交ぜ書きでのワイルドカードの例(2021/7/22)
 ![image](https://user-images.githubusercontent.com/69497430/126580474-fd727682-ae72-4f93-9395-2db5b6535e15.png)
