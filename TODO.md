@@ -50,5 +50,6 @@
 
 - [ ] <span style="color: cyan">(次版)</span>「?文字列」をコピペすることで漢索窓と連携
 
-### 文字送出
+## フックと文字送出
 - [ ] <span style="color: cyan">(次版)</span>SendInputを使った文字列送出
+- [ ] WH_KEYBOARD_LL を使ってキー入力をフック
