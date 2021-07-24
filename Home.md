@@ -1,5 +1,9 @@
 漢直Win の後継を目指す KanchokuWS の今後の予定とか、考えてることとか。「TODO」は[こちら](https://github.com/oktopus1959/KanchokuWS/wiki/TODO)。
 
+## ライセンスについて (2021/7/24)
+前世紀はGPL派だったけど、今世紀に入ってから転向(笑)しました。今は、 [DvorakJ](https://blechmusik.xii.jp/dvorakj/wiliki.cgi?DvorakJ%3A%E5%85%A8%E8%88%AC%3A%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9) も採用している [NYSL](http://www.kmonos.net/nysl/) に近いかな。KanchokuWS も NYSL 準拠と思っていただいて構いません。k.inaba さんも書いてるけど、[PDS](http://www.kmonos.net/nysl/pds.html) というのが一番しっくりくるかも。ある意味、自分の原点なので。
+
+
 ## ひらがなの履歴入力 (2021/7/24)
 KanchokuWS のソースには、ひらがなも履歴入力できるようにしようと思っていろいろ試行錯誤した形跡が残っている。
 
