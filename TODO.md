@@ -1,7 +1,7 @@
 ## キー割り当て
-- [ ] <span style="color: lightpink">CapsLockキーへの対応</span>
-- [ ] 「ひらがな」などの特殊キーへの機能割り当て
-- [ ] カーソル移動へのCtrlキーの割り当て
+- [x] <span style="color: lightpink">CapsLockキーへの対応</span>
+- [x] 「ひらがな」などの特殊キーへの機能割り当て
+- [x] カーソル移動へのCtrlキーの割り当て
 
 ## テーブルファイル
 - [ ] <span style="color: cyan">(次版) </span><span style="color: lightpink">-*>-n>{ } で、第1打健による文字分散を定義できるようにする</span>
@@ -21,7 +21,7 @@
 - [ ] <span style="color: cyan">(次版) </span>優先順位の並べ替えをやる ⇒ デフォルト(左人、右人、左中、右中)も用意するが、設定で変えられるようにする
 
 ## 履歴検索
-- [ ] <span style="color: lightpink">自動履歴検索候補の表示数の上限設定</span>
+- [x] <span style="color: lightpink">自動履歴検索候補の表示数の上限設定</span>
 - [x] キーから始まる最短候補を、少なくとも2番目には表示する
 - [ ] バリエーションの表示抑止
     - [ ] 「自動履歴検索|」 で登録すると、「自動履歴検索候補」などは表示されない（登録はされてもよい）
@@ -61,4 +61,4 @@
 
 ## フックと文字送出
 - [x] SendInputを使った文字列送出
-- [ ] WH_KEYBOARD_LL を使ってキー入力をフック
+- [x] WH_KEYBOARD_LL を使ってキー入力をフック
