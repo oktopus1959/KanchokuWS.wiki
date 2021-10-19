@@ -1,0 +1,2 @@
+![sequence dialog](http://www.plantuml.com/plantuml/proxy?src=https://gist.githubusercontent.com/oktopus1959/92892eb0c38c8afad5830394388b439f/raw)
+![sequence dialog](http://www.plantuml.com/plantuml/proxy?src=https://gist.githubusercontent.com/oktopus1959/c5f4ccd643b9ead5daaab52eecf250a9/raw)
